@@ -4,3 +4,5 @@ etextbook search is a Python script that will:
 * match them to another list of ISBNs, presumably DRM-free ebook titles
 * cross-reference these using OCLC's x-ISBN service to alternate ISBNs
 * spit out a list of matches
+
+Let's look at the history
