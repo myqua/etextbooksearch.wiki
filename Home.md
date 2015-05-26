@@ -5,4 +5,8 @@ etextbook search is a Python script that will:
 * cross-reference these using OCLC's x-ISBN service to alternate ISBNs
 * spit out a list of matches
 
-Let's look at the history
+A list of features to develop
+
+* read the bookstore list from pdf - perhaps from a directory
+* read a group of publishers lists from a directory
+* call the xisbn web service and parse the resulting xml data
